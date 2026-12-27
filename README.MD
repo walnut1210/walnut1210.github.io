@@ -1,40 +1,41 @@
-## A fully open-source site inspired by guns.lol and fakecrime.bio.
+## guns.lol と fakecrime.bio にインスパイアされた、完全オープンソースのウェブサイトです。
 
-## 🎨 Customize it your way
-If you want to change the **music**, **background**, or **cursor**, just replace the corresponding files in the `assets/` folder.  
-Make sure to keep the **same file format** (e.g. `.mp3`, `.png`, `.cur`) to avoid issues.
+## 🎨 自分好みにカスタマイズ
+**音楽**、**背景**、**カーソル**を変更したい場合は、`assets/` フォルダー内の該当ファイルを置き換えてください。  
+問題を防ぐため、`.mp3`、`.png`、`.cur` など、**ファイル形式は元のものと同じにしてください**。
 
-You can fully edit the script, change styles, add features, or fix bugs — go wild.  
-Have fun creating your own version!
+スクリプトを自由に編集したり、スタイルを変更したり、機能を追加したり、バグを修正したりできます。  
+ぜひ自分だけのバージョンを作ってみてください！
 
-## 🛠 How to use
-Just open `index.html` in your browser with a live server. No setup required.
+## 🛠 使い方
+ライブサーバーを使用して、ブラウザーで `index.html` を開くだけです。特別なセットアップは必要ありません。
 
 ![Image](https://github.com/user-attachments/assets/157b3b78-a61a-446b-8fd1-4f96ffaa532e)
 
-## 🎨 Add Your Own Assets
+## 🎨 オリジナルの素材を追加する
 
-To keep this repository lightweight, no music, videos, fonts, or GIFs are included.
+このリポジトリを軽量に保つため、音楽、動画、フォント、GIFは同梱していません。
 
-If you want your site to work and look like the preview, you need to **add your own media files** (from YouTube, music libraries, etc.) into the `assets/` folder using the **exact same filenames and formats** listed below.
+プレビューと同じようにサイトを動作・表示させるには、以下に記載されている**正確なファイル名と形式**で、自分のメディアファイル（YouTubeや音楽ライブラリなどから用意したもの）を `assets/` フォルダーに追加する必要があります。
 
-This is just a simplified setup — feel free to change the filenames, add more, or completely rewrite the script to match your own style and preferences.
+ここで紹介しているのは簡易的なセットアップ方法です。ファイル名の変更、ファイルの追加、スクリプトの全面的な書き換えなど、自分の好みやスタイルに合わせて自由に変更できます。
 
---> Youtube Tutorial: https://www.youtube.com/watch?v=t6dMfxc8u5g
+--> YouTubeチュートリアル: https://www.youtube.com/watch?v=t6dMfxc8u5g
+
 ---
 
-### 📥 Required Files to Add (Default Setup)
+### 📥 追加が必要なファイル（デフォルト設定）
 
-Place your files into the `assets/` folder with these exact filenames:
+以下の正確なファイル名で、ファイルを `assets/` フォルダーに配置してください。
 
-#### 🎧 Music (MP3)
+#### 🎧 音楽（MP3）
 - `anime_music.mp3`
 - `background_music.mp3`
 - `car_music.mp3`
 - `hacker_music.mp3`
 - `rain_music.mp3`
 
-#### 🎥 Background Videos (MP4 / MOV)
+#### 🎥 背景動画（MP4 / MOV）
 - `anime_background.mp4`
 - `background.mp4`
 - `car_background.mp4`
@@ -43,9 +44,9 @@ Place your files into the `assets/` folder with these exact filenames:
 - `rain_background.mov`
 - `snow_overlay.mp4`
 
-> 🎬 Use tools like [ClipConverter.cc](https://www.clipconverter.cc/) or [YTMP3.cc](https://ytmp3.cc/) to convert YouTube videos into `.mp4` or `.mov`.
+> 🎬 動画ファイルの形式を変換する場合は、利用規約や著作権に注意し、適切な方法で用意してください。
 
-#### 🖼️ Icons & Cursors (PNG)
+#### 🖼️ アイコン・カーソル（PNG）
 - `custom_cursor.png`
 - `github.png`
 - `discord.png`
@@ -56,11 +57,11 @@ Place your files into the `assets/` folder with these exact filenames:
 - `csharp.png`
 - `developer.png`
 
-#### 🔤 Fonts
+#### 🔤 フォント
 - `Angel_wish.ttf`  
-  *(You can use any font, just rename it to match this file)*
+  （任意のフォントを使用できます。このファイル名に変更してください。）
 
-#### 🎞️ Profile / Role GIFs (GIF)
+#### 🎞️ プロフィール・ロール用GIF（GIF）
 - `profile.gif`
 - `hated_guns.gif`
 - `hated_fakecrime.gif`
@@ -72,18 +73,17 @@ Place your files into the `assets/` folder with these exact filenames:
 - `verified.gif`
 
 ---
-✅ **Important:**  
-- File extensions and names must match exactly for the current code to recognize them  
-- Of course, you are free to **change the script**, **use your own filenames**, **add/remove anything**, or fully customize how assets are loaded — this is just a working default
 
-🧠 Have fun building your own style! ![Image](https://github.com/user-attachments/assets/a0ba6f75-bcab-4560-9671-e3e87a6e2c06)
+✅ **重要**
+- 現在のコードでファイルを認識させるには、拡張子とファイル名を正確に一致させる必要があります。
+- もちろん、スクリプトの変更、ファイル名の変更、項目の追加・削除、素材の読み込み方法の全面的なカスタマイズも自由です。ここに記載した内容は、あくまで動作するデフォルト設定です。
 
-## 🌐 Community & Support
-- 💬 Join our Discord: [discord.gg/motiongoats](https://discord.gg/motiongoats)
-- ☕ Like the project? Buy me a coffee BTC: bc1qzu5sdzydwh3sulsd25rs57rpn4czyrctm4neph
-- ⭐ If you enjoy this, consider leaving a star on the repo!
+🧠 自分だけのスタイル作りを楽しんでください！ ![Image](https://github.com/user-attachments/assets/a0ba6f75-bcab-4560-9671-e3e87a6e2c06)
+
+## 🌐 コミュニティ・サポート
+- 💬 Discordに参加: [discord.gg/motiongoats](https://discord.gg/motiongoats)
+- ☕ プロジェクトを気に入ったら、BTCでコーヒーをおごってください: `bc1qzu5sdzydwh3sulsd25rs57rpn4czyrctm4neph`
+- ⭐ 気に入った場合は、リポジトリにStarを付けていただけると嬉しいです！
 
 ![Image](https://github.com/user-attachments/assets/feed39df-8b60-46d5-9bf8-b12a5bb70395)
 ![Image](https://github.com/user-attachments/assets/8ee03242-3c84-400f-8d6d-2b376f49ab4f)
-
-
